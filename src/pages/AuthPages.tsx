@@ -66,7 +66,7 @@ function AuthShell({
             </div>
           </div>
           <p className="text-xs text-navy-400">
-            © 2025 BharatInvest Technologies Pvt. Ltd.
+            © 2026 BharatInvest Technologies Pvt. Ltd.
           </p>
         </div>
       </div>
